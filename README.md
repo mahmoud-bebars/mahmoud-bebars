@@ -14,7 +14,7 @@
 
 ### What I do
 
-I'm a backend-focused engineer who builds AI-powered systems and ships products independently under **MedevTech**. By day I work on backend and AI at [benjaltech](https://benjaltech.com) the rest of my time goes into products of my own.
+I'm a backend-focused engineer who builds AI-powered systems and ships products independently under **MedevTech**. By day I work on backend and AI at [BenJalTech](https://benjaltech.com) the rest of my time goes into products of my own.
 
 Not tutorials. Not side projects. Real products, running in production.
 
